@@ -1,0 +1,24 @@
+<?php
+
+namespace App\Providers;
+
+use Illuminate\Support\ServiceProvider;
+
+class AppServiceProvider extends ServiceProvider
+{
+    /**
+     * تسجيل أي خدمات للتطبيق.
+     */
+    public function register(): void
+    {
+        //
+    }
+
+    /**
+     * تهيئة أي خدمات للتطبيق.
+     */
+    public function boot(): void
+    {
+        //
+    }
+}
