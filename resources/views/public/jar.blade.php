@@ -320,7 +320,7 @@
 <span class="material-symbols-outlined text-primary cursor-pointer hover:scale-110 transition-transform" role="button" tabindex="0" aria-label="الإعدادات">settings</span>
 </div>
 </header> --}}
-<main class="relative z-10 flex flex-col items-center justify-center min-h-screen pt-20 pb-24 px-4">
+<main class="relative z-10 flex flex-col items-center justify-center min-h-screen pt-10 pb-24 px-4">
 <!-- Hero Section -->
 <div class="text-center mb-10 space-y-2">
 <h1 class="font-display-jar text-display-jar-mobile md:text-display-jar text-primary-fixed-dim drop-shadow-sm">
