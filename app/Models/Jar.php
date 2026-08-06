@@ -37,7 +37,7 @@ class Jar extends Model
     }
     public function dailyTitle()
     {
-        return $this->belongsTo(dailyTitle::class);
+        return $this->belongsTo(DailyTitle::class);
     }
 
     /**
